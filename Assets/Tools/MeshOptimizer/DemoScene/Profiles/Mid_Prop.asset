@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f88dfd1e54342c4dacb00e97f89cab9, type: 3}
+  m_Name: Mid_Prop
+  m_EditorClassIdentifier: DevCrow.Tools.MeshOptimizer::DevCrow.Tools.MeshOptimizer.MeshOptimizationProfile
+  _castShadows: 1
+  _receiveShadows: 1
+  _contributeGI: 0
+  _receiveGI: 2
+  _staticBatching: 1
+  _occluderStatic: 0
+  _occludeeStatic: 1
+  _lightProbeUsage: 1
+  _reflectionProbeUsage: 2
+  _motionVectors: 0
+  _allowDynamicOcclusion: 1
+  _meshCompression: 1
+  _normalsMode: 0
+  _indexFormat: 0
+  _optimizeMesh: 1
+  _readWriteEnabled: 0
+  _generateLightmapUVs: 0
+  _weldVertices: 1
